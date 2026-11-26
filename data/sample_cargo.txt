@@ -1,0 +1,8 @@
+# ERL-HUB Sample Post-Earthquake Relief Cargo Dataset
+# Format: cargoId itemName quantity unitWeightKg priorityLevel (1=Routine, 2=Urgent, 3=Critical)
+CRG-101 Ration_Kits 250 5.0 2
+CRG-102 Trauma_Triage_Medicine 60 1.5 3
+CRG-103 Clean_Water_Tanks 45 20.0 3
+CRG-104 Thermal_Blankets 300 1.5 1
+CRG-105 Portable_Generators 12 35.0 2
+CRG-106 Surgical_Oxygen_Cylinders 30 12.0 3
