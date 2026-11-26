@@ -1,0 +1,23 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+*.app
+build/
+bin/
+
+# Runtime generated binary logs and temp files
+data/logs/*.bin
+data/logs/*.dat
+data/logs/*.tmp
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
