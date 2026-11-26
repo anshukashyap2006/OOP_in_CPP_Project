@@ -39,5 +39,5 @@ mingw32-make run
 - [x] **Checkpoint 1:** Unit I — Namespaces, overloaded allocation, reference semantics, `IncidentCommander`
 - [x] **Checkpoint 2:** Unit II — `ReliefCargo`, `DistributionDepot`, `TransportVehicle`, dynamic memory & operators
 - [x] **Checkpoint 3:** Unit III — Inheritance, diamond resolution (`virtual` base), containership, polymorphism
-- [ ] **Checkpoint 4:** Unit IV — Exceptions, binary `std::fstream` persistence, `PriorityDispatchQueue<T>`, functors & manipulators
+- [x] **Checkpoint 4:** Unit IV — Exceptions, binary `std::fstream` persistence, `PriorityDispatchQueue<T>`, functors & manipulators
 - [ ] **Checkpoint 5:** Sample data, interactive menu & full demo, final documentation
