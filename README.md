@@ -25,7 +25,7 @@ CppProject/
 Using `g++` directly on Windows (PowerShell / CMD):
 ```powershell
 mkdir build -Force
-g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude src/main.cpp -o build/erl_hub.exe
+g++ -std=c++17 -Wall -Wextra -pedantic -static -Iinclude src/*.cpp -o build/erl_hub.exe
 .\build\erl_hub.exe
 ```
 
@@ -36,7 +36,7 @@ mingw32-make run
 
 ## Implementation Progress
 - [x] **Checkpoint 0:** Project setup, `.gitignore`, `Makefile`, starter `README.md`, and `main.cpp`
-- [ ] **Checkpoint 1:** Unit I — Namespaces, overloaded allocation, reference semantics, `IncidentCommander`
+- [x] **Checkpoint 1:** Unit I — Namespaces, overloaded allocation, reference semantics, `IncidentCommander`
 - [ ] **Checkpoint 2:** Unit II — `ReliefCargo`, `DistributionDepot`, `TransportVehicle`, dynamic memory & operators
 - [ ] **Checkpoint 3:** Unit III — Inheritance, diamond resolution (`virtual` base), containership, polymorphism
 - [ ] **Checkpoint 4:** Unit IV — Exceptions, binary `std::fstream` persistence, `PriorityDispatchQueue<T>`, functors & manipulators

@@ -1,5 +1,5 @@
 CXX := g++
-CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -Iinclude
+CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic -static -Iinclude
 
 TARGET := build/erl_hub.exe
 SRCS := $(wildcard src/*.cpp)
